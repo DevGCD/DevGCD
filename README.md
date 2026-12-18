@@ -19,7 +19,7 @@ I like working with people, I use good judgment, and I am ready for new challeng
 | Languages | Python, SQL |
 | Backend | FastAPI, SQLAlchemy, Alembic, PostgreSQL |
 | Automation | n8n, Telegram bots, Microsoft Graph (OneDrive) |
-| AI | Claude and other LLM APIs, vision models that read documents and photos (with a person confirming) |
+| AI | ChatGPT, Codex, Claude and other LLM APIs, vision models that read documents and photos (with a person confirming) |
 | Quality and delivery | pytest, GitHub Actions (CI), Docker |
 | Data | Pandas, Power BI, machine learning basics (scikit-learn) |
 
@@ -65,7 +65,7 @@ Soy sociable, con criterio y estoy dispuesto a enfrentar nuevos retos.
 - **Lenguajes:** Python, SQL
 - **Backend:** FastAPI, SQLAlchemy, Alembic, PostgreSQL
 - **Automatización:** n8n, bots de Telegram, Microsoft Graph (OneDrive)
-- **IA:** Claude y otras APIs de LLM, visión para leer documentos y fotos (siempre con una persona que confirma)
+- **IA:** ChatGPT, Codex, Claude y otras APIs de LLM, visión para leer documentos y fotos (siempre con una persona que confirma)
 - **Calidad y entrega:** pytest, GitHub Actions (CI), Docker
 - **Datos:** Pandas, Power BI, bases de machine learning
 
