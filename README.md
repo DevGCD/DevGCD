@@ -31,12 +31,12 @@ I like working with people, I use good judgment, and I am ready for new challeng
 
 ## Projects
 
-Anonymized versions of my projects are being published. They contain no real company data.
+Anonymized versions of my projects. They contain no real company data.
 
-- **Telegram + n8n lab QA bot** — records lab results and keeps them organized. *(coming soon)*
-- **Tanker tracking bot** — follows tanker arrivals and shipping documents, with AI reading the documents and a person confirming each value. *(coming soon)*
-- **Batch automation workflows** — creates batch documents from a few inputs. *(coming soon)*
-- **Batch records web app** — FastAPI + PostgreSQL app with automated tests and CI. *(coming soon)*
+- [**Telegram + n8n lab QA bot**](https://github.com/DevGCD/lab-qa-telegram-bot) — records lab results and keeps them organized.
+- [**Tanker tracking bot**](https://github.com/DevGCD/agave-tanker-bot) — follows tanker arrivals and shipping documents, with AI reading the documents and a person confirming each value.
+- [**Batch automation workflows**](https://github.com/DevGCD/batchflow-automation-reference) — creates batch documents from a few inputs.
+- [**Batch records web app**](https://github.com/DevGCD/blending-batch-app) — FastAPI + PostgreSQL app with automated tests and CI.
 
 ## Bootcamp projects
 
@@ -71,7 +71,12 @@ Soy sociable, con criterio y estoy dispuesto a enfrentar nuevos retos.
 
 ## Proyectos
 
-Estoy publicando versiones anonimizadas, sin datos reales de ninguna empresa: bot de control de calidad de laboratorio, bot de seguimiento de cisternas, flujos de automatización de lotes y una aplicación web de registros de lotes. *(próximamente)*
+Versiones anonimizadas, sin datos reales de ninguna empresa:
+
+- [**Bot de control de calidad de laboratorio**](https://github.com/DevGCD/lab-qa-telegram-bot) (Telegram + n8n)
+- [**Bot de seguimiento de cisternas**](https://github.com/DevGCD/agave-tanker-bot)
+- [**Flujos de automatización de lotes**](https://github.com/DevGCD/batchflow-automation-reference)
+- [**Aplicación web de registros de lotes**](https://github.com/DevGCD/blending-batch-app) (FastAPI + PostgreSQL, con pruebas y CI)
 
 Mis proyectos del bootcamp están en mi cuenta anterior: [Alemax019](https://github.com/Alemax019).
 
